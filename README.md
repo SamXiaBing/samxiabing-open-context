@@ -8,7 +8,7 @@ Articles are written in **Chinese** (deep technical dives, published weekly on W
 this repository is the **dated, structured, machine-readable snapshot** of that work —
 my open context, in the sense of [lizheng-open-context](https://github.com/sunyuzheng/lizheng-open-context):
 not a persona prompt, but a source-grounded corpus you can search, cite, and build on.
-English translations are provided alongside each article (`*.en.md`) — 86/86 available.
+English translations are provided alongside each article (`*.en.md`) — 104/104 available.
 
 ## How to use this repo
 
@@ -22,10 +22,10 @@ English translations are provided alongside each article (`*.en.md`) — 86/86 a
 
 ## Series index
 
-86 published articles. **Title** links to the English translation; **中文** links to
+104 published articles. **Title** links to the English translation; **中文** links to
 the original Chinese article.
 
-### Car Paint Materials (6)
+### Car Paint Materials (7)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -35,8 +35,9 @@ the original Chinese article.
 | 2026-08-12 | [Cockpit 3D HMI Materials: Car Paint (Part 4) — The ClearCoat Layer: Clearcoat and Mirror Reflection](articles/carpaint/座舱3D HMI材质：车漆（四）ClearCoat 层：清漆与镜面反射/座舱3D HMI材质：车漆（四）ClearCoat 层：清漆与镜面反射.en.md) | 座舱3D HMI材质：车漆（四）ClearCoat 层：清漆与镜面反射 |
 | 2026-08-19 | [Cockpit 3D HMI Materials: Car Paint (Part 5) — The Wrap Mask Layer](articles/carpaint/座舱3D HMI材质：车漆（五）车衣遮罩层/座舱3D HMI材质：车漆（五）车衣遮罩层.en.md) | 座舱3D HMI材质：车漆（五）车衣遮罩层 |
 | 2026-08-26 | [Cockpit 3D HMI Materials: Car Paint (Part 6) — The Weather Effects Layer](articles/carpaint/座舱3D HMI材质：车漆（六）天气特效层/座舱3D HMI材质：车漆（六）天气特效层.en.md) | 座舱3D HMI材质：车漆（六）天气特效层 |
+| 2026-09-28 | [Cockpit 3D HMI Materials: Paint Material for SR-Perceived Vehicles](articles/carpaint/座舱3D HMI材质：SR 感知车辆车漆材质/座舱3D HMI材质：SR 感知车辆车漆材质.en.md) | 座舱3D HMI材质：SR 感知车辆车漆材质 |
 
-### Scene Materials & Effects (13)
+### Scene Materials & Effects (18)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -52,9 +53,14 @@ the original Chinese article.
 | 2026-07-15 | [Cockpit 3D HMI Scenes: Volumetric Light Beams for Car Lights](articles/rendering/座舱3D HMI场景：车灯光柱的体积光效果/座舱3D HMI场景：车灯光柱的体积光效果.en.md) | 座舱3D HMI场景：车灯光柱的体积光效果 |
 | 2026-09-02 | [Cockpit 3D HMI Scenes: The Water Surface Effect](articles/rendering/座舱3D HMI场景：水面效果/座舱3D HMI场景：水面效果.en.md) | 座舱3D HMI场景：水面效果 |
 | 2026-09-09 | [Cockpit 3D HMI Materials: Breaking Down the Lighting of the Translucent Car Shell](articles/rendering/座舱3D HMI材质：透明车壳材质的光效拆解/座舱3D HMI材质：透明车壳材质的光效拆解.en.md) | 座舱3D HMI材质：透明车壳材质的光效拆解 |
+| 2026-09-15 | [Cockpit 3D HMI Scenes: The Other Half of Metalness Lives in the Lighting](articles/rendering/座舱3D HMI场景：金属感的另一半，藏在布光里/座舱3D HMI场景：金属感的另一半，藏在布光里.en.md) | 座舱3D HMI场景：金属感的另一半，藏在布光里 |
+| 2026-09-15 | [Cockpit 3D HMI Materials: Four Faces of the Seat — Leather, Gray-White, Ghosting, and Light Bands](articles/rendering/座舱3D HMI材质：座椅的四副面孔——皮质、灰白、虚化与光带/座舱3D HMI材质：座椅的四副面孔——皮质、灰白、虚化与光带.en.md) | 座舱3D HMI材质：座椅的四副面孔——皮质、灰白、虚化与光带 |
 | 2026-09-16 | [Cockpit 3D HMI Materials: Wheel Rim — From Generic Lit to MatCap](articles/rendering/座舱3D HMI材质：轮毂——从通用 Lit 到 MatCap/座舱3D HMI材质：轮毂——从通用 Lit 到 MatCap.en.md) | 座舱3D HMI材质：轮毂——从通用 Lit 到 MatCap |
+| 2026-09-21 | [Cockpit 3D HMI Scenes: The Four Layers of Lighting in a Desktop Car Scene](articles/rendering/座舱3D HMI场景：车模桌面场景光源的四个层面/座舱3D HMI场景：车模桌面场景光源的四个层面.en.md) | 座舱3D HMI场景：车模桌面场景光源的四个层面 |
+| 2026-10-10 | [Cockpit 3D HMI Materials: Material States for Seat Adjustment](articles/rendering/座舱3D HMI材质：座椅调节的材质状态/座舱3D HMI材质：座椅调节的材质状态.en.md) | 座舱3D HMI材质：座椅调节的材质状态 |
+| 2026-10-21 | [Cabin 3D HMI Materials: Seat Comfort Feature Effects](articles/rendering/座舱3D HMI材质：座椅舒适功能特效/座舱3D HMI材质：座椅舒适功能特效.en.md) | 座舱3D HMI材质：座椅舒适功能特效 |
 
-### Performance (8)
+### Performance (10)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -66,6 +72,8 @@ the original Chinese article.
 | 2026-08-17 | [Cockpit 3D HMI Performance: Too Many Instantiates Stuttering Like a Slideshow? Try Frame-Spread Loading](articles/perf/座舱3D HMI性能：Instantiate 太多卡成 PPT？试试分帧加载/座舱3D HMI性能：Instantiate 太多卡成 PPT？试试分帧加载.en.md) | 座舱3D HMI性能：Instantiate 太多卡成 PPT？试试分帧加载 |
 | 2026-09-07 | [Cockpit 3D HMI Performance: Memory Leak? The Trap of “Recycling”](articles/perf/座舱3D HMI性能：内存泄漏？关于“回收”的陷阱/座舱3D HMI性能：内存泄漏？关于“回收”的陷阱.en.md) | 座舱3D HMI性能：内存泄漏？关于“回收”的陷阱 |
 | 2026-09-14 | [Cockpit 3D HMI Performance: The Symmetry of Object Pool Acquisition and Reclamation](articles/perf/座舱3D HMI性能：对象池接入与回收的对称性/座舱3D HMI性能：对象池接入与回收的对称性.en.md) | 座舱3D HMI性能：对象池接入与回收的对称性 |
+| 2026-10-19 | [Cabin 3D HMI Performance: From a Background Memory Leak to a Communication Refactor](articles/perf/座舱3D HMI性能：从后台内存泄漏到通信机制改造/座舱3D HMI性能：从后台内存泄漏到通信机制改造.en.md) | 座舱3D HMI性能：从后台内存泄漏到通信机制改造 |
+| 2026-10-26 | [Cockpit 3D HMI Performance: Where App Cold Start Overruns Its Budget](articles/perf/座舱3D HMI性能：应用冷启超标的耗时点/座舱3D HMI性能：应用冷启超标的耗时点.en.md) | 座舱3D HMI性能：应用冷启超标的耗时点 |
 
 ### Stability (4)
 
@@ -76,7 +84,7 @@ the original Chinese article.
 | 2026-08-24 | [Cockpit 3D HMI Stability: Black Screens · Binder Cleanup and Lock Contention](articles/stability/座舱3D HMI稳定性：黑屏 · binder清理与锁竞争/座舱3D HMI稳定性：黑屏 · binder清理与锁竞争.en.md) | 座舱3D HMI稳定性：黑屏 · binder清理与锁竞争 |
 | 2026-08-31 | [Cockpit 3D HMI Stability: Black Screen · False Kills Triggered by STR](articles/stability/座舱3D HMI稳定性：黑屏 · STR引发的误杀/座舱3D HMI稳定性：黑屏 · STR引发的误杀.en.md) | 座舱3D HMI稳定性：黑屏 · STR引发的误杀 |
 
-### Dev Framework (9)
+### Dev Framework (15)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -89,6 +97,12 @@ the original Chinese article.
 | 2026-09-04 | [Cockpit 3D HMI Framework: Entry Point Design and the Startup Flow](articles/framework/座舱3D HMI 框架：应用框架的入口设计与启动流程/座舱3D HMI 框架：应用框架的入口设计与启动流程.en.md) | 座舱3D HMI 框架：应用框架的入口设计与启动流程 |
 | 2026-09-11 | [Cockpit 3D HMI Development Framework: Putting the MVC Architecture into Practice](articles/framework/座舱3D HMI 开发框架：MVC架构的工程化落地/座舱3D HMI 开发框架：MVC架构的工程化落地.en.md) | 座舱3D HMI 开发框架：MVC架构的工程化落地 |
 | 2026-09-18 | [Cockpit 3D HMI Development Framework: Design and Purpose of the Command Mechanism](articles/framework/座舱3D HMI 开发框架：Command 机制的设计与用途/座舱3D HMI 开发框架：Command 机制的设计与用途.en.md) | 座舱3D HMI 开发框架：Command 机制的设计与用途 |
+| 2026-09-23 | [Cockpit 3D HMI Framework: Model Data Registration and the Query Mechanism](articles/framework/座舱3D HMI 框架：Model 数据注册与 Query 查询机制/座舱3D HMI 框架：Model 数据注册与 Query 查询机制.en.md) | 座舱3D HMI 框架：Model 数据注册与 Query 查询机制 |
+| 2026-09-29 | [Cockpit 3D HMI Development Framework: Splitting and Tidying Controller Responsibilities](articles/framework/座舱3D HMI 开发框架：Controller 的职责与规整/座舱3D HMI 开发框架：Controller 的职责拆分与规整.en.md) | 座舱3D HMI 开发框架：Controller 的职责与规整 |
+| 2026-10-13 | [Cockpit 3D HMI Framework: Pooling and Returning in Resource Loading](articles/framework/座舱3D HMI 框架：Resource 资源加载的池化与归还/座舱3D HMI 框架：Resource 资源加载的池化与归还.en.md) | 座舱3D HMI 框架：Resource 资源加载的池化与归还 |
+| 2026-10-16 | [Cockpit 3D HMI Framework: The Entry Point of the Resource Management Module](articles/framework/座舱3D HMI 框架：资源管理模块的入口/座舱3D HMI 框架：资源管理模块的入口.en.md) | 座舱3D HMI 框架：资源管理模块的入口 |
+| 2026-10-23 | [Cockpit 3D HMI Framework: The AssetLoaderBase Loader](articles/framework/座舱3D HMI 框架：AssetLoaderBase 加载器/座舱3D HMI 框架：AssetLoaderBase 加载器.en.md) | 座舱3D HMI 框架：AssetLoaderBase 加载器 |
+| 2026-10-27 | [Cockpit 3D HMI Framework: Caching and Release in AssetLoaderPool](articles/framework/座舱3D HMI 框架：AssetLoaderPool 的缓存与释放/座舱3D HMI 框架：AssetLoaderPool 的缓存与释放.en.md) | 座舱3D HMI 框架：AssetLoaderPool 的缓存与释放 |
 
 ### Localization (5)
 
@@ -109,7 +123,7 @@ the original Chinese article.
 | 2026-07-10 | [Cockpit 3D HMI Toolchain: The Asset Import Rules Module](articles/tools/座舱3D HMI工具链：资产导入规则模块/座舱3D HMI工具链：资产导入规则模块.en.md) | 座舱3D HMI工具链：资产导入规则模块 |
 | 2026-07-17 | [Cockpit 3D HMI Toolchain: A Debug Panel Generated from Configuration Files](articles/tools/座舱3D HMI工具链：依据配置文件生成的调试面板/座舱3D HMI工具链：依据配置文件生成的调试面板.en.md) | 座舱3D HMI工具链：依据配置文件生成的调试面板 |
 
-### SR · Surround Rendering (23)
+### SR · Surround Rendering (27)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -136,6 +150,10 @@ the original Chinese article.
 | 2026-09-03 | [Intelligent Driving SR Development: The Multiple Identities of a Light Strip](articles/sr/智驾 SR 开发：一条灯带的多重身份/智驾 SR 开发：一条灯带的多重身份.en.md) | 智驾 SR 开发：一条灯带的多重身份 |
 | 2026-09-10 | [ADAS SR Development: A Geometric Detection Scheme for Parking Slot Selection](articles/sr/智驾 SR 开发：车位点选的几何检测方案/智驾 SR 开发：车位点选的几何检测方案.en.md) | 智驾 SR 开发：车位点选的几何检测方案 |
 | 2026-09-17 | [ADAS SR Development: Pedestrian Animation — Animator or VAT?](articles/sr/智驾 SR 开发：行人动画选 Animator 还是 VAT？/智驾 SR 开发：行人动画选 Animator 还是 VAT？.en.md) | 智驾 SR 开发：行人动画选 Animator 还是 VAT？ |
+| 2026-09-22 | [ADAS SR Development: Flowing Lane Dashes](articles/sr/智驾 SR 开发：流动的道路虚线/智驾 SR 开发：流动的道路虚线.en.md) | 智驾 SR 开发：流动的道路虚线 |
+| 2026-09-29 | [ADAS SR Development: Dynamic Ground Sinking for SR Terrain](articles/sr/智驾 SR 开发：SR 地面的动态下沉方案/智驾 SR 开发：SR 地面的动态下沉方案.en.md) | 智驾 SR 开发：SR 地面的动态下沉方案 |
+| 2026-10-12 | [Smart Driving SR Development: Body Part Animation Without a Tween Library](articles/sr/智驾 SR 开发：不用补间库的车身部件动画/智驾 SR 开发：不用补间库的车身部件动画.en.md) | 智驾 SR 开发：不用补间库的车身部件动画 |
+| 2026-10-22 | [ADAS SR Development: Detecting and Trimming Loop-Back Segments on the Trajectory Line](articles/sr/智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪/智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪.en.md) | 智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪 |
 
 ### Engineering Notes (14)
 

@@ -1,0 +1,4 @@
+D:\AIWorkSpace\articles-corpus\articles\rendering\座舱3D HMI材质：座椅调节的材质状态\座舱3D HMI材质：座椅调节的材质状态.md
+D:\AIWorkSpace\articles-corpus\articles\sr\智驾 SR 开发：不用补间库的车身部件动画\智驾 SR 开发：不用补间库的车身部件动画.md
+D:\AIWorkSpace\articles-corpus\articles\framework\座舱3D HMI 框架：Resource 资源加载的池化与归还\座舱3D HMI 框架：Resource 资源加载的池化与归还.md
+D:\AIWorkSpace\articles-corpus\articles\framework\座舱3D HMI 框架：资源管理模块的入口\座舱3D HMI 框架：资源管理模块的入口.md
