@@ -8,7 +8,7 @@ Articles are written in **Chinese** (deep technical dives, published weekly on W
 this repository is the **dated, structured, machine-readable snapshot** of that work —
 my open context, in the sense of [lizheng-open-context](https://github.com/sunyuzheng/lizheng-open-context):
 not a persona prompt, but a source-grounded corpus you can search, cite, and build on.
-English translations are provided alongside each article (`*.en.md`) — 115/115 available.
+English translations are provided alongside each article (`*.en.md`) — 120/120 available.
 
 ## How to use this repo
 
@@ -22,7 +22,7 @@ English translations are provided alongside each article (`*.en.md`) — 115/115
 
 ## Series index
 
-115 published articles. **Title** links to the English translation; **中文** links to
+120 published articles. **Title** links to the English translation; **中文** links to
 the original Chinese article.
 
 ### Car Paint Materials (7)
@@ -164,7 +164,7 @@ the original Chinese article.
 | 2026-10-29 | [ADAS SR Development: Height-Based Trimming of the Cruise Trajectory to Avoid Multi-Floor Overlap](articles/sr/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡.en.md) | 智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡 |
 | 2026-11-05 | [ADAS SR Development: The Computed Sky](articles/sr/智驾 SR 开发：演算出的天空/智驾 SR 开发：演算出的天空.en.md) | 智驾 SR 开发：演算出的天空 |
 
-### Engineering Notes (16)
+### Engineering Notes (21)
 
 | Date | Title | 中文 |
 |---|---|---|
@@ -182,8 +182,13 @@ the original Chinese article.
 | 2026-06-19 | [3D HMI Logging on In-Vehicle Units: Performance Costs and Control Strategies](articles/misc/车机端 3D HMI 日志打印：性能影响与控制策略/车机端 3D HMI 日志打印：性能影响与控制策略.en.md) | 车机端 3D HMI 日志打印：性能影响与控制策略 |
 | 2026-06-24 | [Punch a Hole in the 3D View and Fill It with Video](articles/misc/3D 视图挖个洞，把视频画面填进去/3D 视图挖个洞，把视频画面填进去.en.md) | 3D 视图挖个洞，把视频画面填进去 |
 | 2026-09-05 | [Generative UI on the Vehicle Head Unit: A Native Unity UI Toolkit Renderer for the A2UI Protocol](articles/misc/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案.en.md) | 车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案 |
+| 2026-11-18 | [A 1.4 MB 3D World: Procedural Content Production in the AI Era](articles/misc/1.4 MB 的 3D 世界：AI 时代的程序化内容生产/1.4 MB 的 3D 世界：AI 时代的程序化内容生产.en.md) | 1.4 MB 的 3D 世界：AI 时代的程序化内容生产 |
 | 2026-11-25 | [From Feature Entries to Capability Orchestration: Thoughts on the Evolution of Cockpit Software in the AIOS Era](articles/misc/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考.en.md) | 从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考 |
+| 2026-12-02 | [The Flashing Desktop: Bleed-Through Problems When Switching Cockpit Apps](articles/misc/闪现的桌面：座舱应用切换中的透底问题/闪现的桌面：座舱应用切换中的透底问题.en.md) | 闪现的桌面：座舱应用切换中的透底问题 |
 | 2026-12-08 | [When AI No Longer Needs Us to Do 3D This Way](articles/misc/当AI不再需要我们这样做3D/当AI不再需要我们这样做3D.en.md) | 当AI不再需要我们这样做3D |
+| 2026-12-15 | [Looking at the Cockpit from Another Angle: Thoughts on the Evaluation System](articles/misc/换个角度看座舱：评价体系带来的思考/换个角度看座舱：评价体系带来的思考.en.md) | 换个角度看座舱：评价体系带来的思考 |
+| 2026-12-22 | [Notes from the AI Game Development Forum: You Have to Know What You Want](articles/misc/AI游戏开发论坛的见闻与思考：得知道想要什么/AI游戏开发论坛的见闻与思考：得知道想要什么.en.md) | AI游戏开发论坛的见闻与思考：得知道想要什么 |
+| 2026-12-28 | [AI Game Development Workshop: A Hands-On Experience and Technical Observations](articles/misc/AI游戏开发Workshop：一次现场体验与技术观察/AI游戏开发Workshop：一次现场体验与技术观察.en.md) | AI游戏开发Workshop：一次现场体验与技术观察 |
 
 ## Data layer
 

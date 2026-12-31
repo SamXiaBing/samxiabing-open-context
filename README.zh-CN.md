@@ -14,7 +14,7 @@
 
 ## 系列索引
 
-共 115 篇已发表文章，其中 115 篇提供英文版（*.en.md，与原文同目录）。英文主版索引见 [README.md](README.md)。
+共 120 篇已发表文章，其中 120 篇提供英文版（*.en.md，与原文同目录）。英文主版索引见 [README.md](README.md)。
 
 ### 车漆材质系列（Car Paint Materials）（7 篇）
 
@@ -155,7 +155,7 @@
 | 2026-10-29 | 智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡 | [ADAS SR Development: Height-Based Trimming of the Cruise Trajectory to Avoid Multi-Floor Overlap](articles/sr/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡.en.md) |
 | 2026-11-05 | 智驾 SR 开发：演算出的天空 | [ADAS SR Development: The Computed Sky](articles/sr/智驾 SR 开发：演算出的天空/智驾 SR 开发：演算出的天空.en.md) |
 
-### 工程实践拾遗（Engineering Notes）（16 篇）
+### 工程实践拾遗（Engineering Notes）（21 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -173,8 +173,13 @@
 | 2026-06-19 | 车机端 3D HMI 日志打印：性能影响与控制策略 | [3D HMI Logging on In-Vehicle Units: Performance Costs and Control Strategies](articles/misc/车机端 3D HMI 日志打印：性能影响与控制策略/车机端 3D HMI 日志打印：性能影响与控制策略.en.md) |
 | 2026-06-24 | 3D 视图挖个洞，把视频画面填进去 | [Punch a Hole in the 3D View and Fill It with Video](articles/misc/3D 视图挖个洞，把视频画面填进去/3D 视图挖个洞，把视频画面填进去.en.md) |
 | 2026-09-05 | 车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案 | [Generative UI on the Vehicle Head Unit: A Native Unity UI Toolkit Renderer for the A2UI Protocol](articles/misc/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案.en.md) |
+| 2026-11-18 | 1.4 MB 的 3D 世界：AI 时代的程序化内容生产 | [A 1.4 MB 3D World: Procedural Content Production in the AI Era](articles/misc/1.4 MB 的 3D 世界：AI 时代的程序化内容生产/1.4 MB 的 3D 世界：AI 时代的程序化内容生产.en.md) |
 | 2026-11-25 | 从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考 | [From Feature Entries to Capability Orchestration: Thoughts on the Evolution of Cockpit Software in the AIOS Era](articles/misc/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考.en.md) |
+| 2026-12-02 | 闪现的桌面：座舱应用切换中的透底问题 | [The Flashing Desktop: Bleed-Through Problems When Switching Cockpit Apps](articles/misc/闪现的桌面：座舱应用切换中的透底问题/闪现的桌面：座舱应用切换中的透底问题.en.md) |
 | 2026-12-08 | 当AI不再需要我们这样做3D | [When AI No Longer Needs Us to Do 3D This Way](articles/misc/当AI不再需要我们这样做3D/当AI不再需要我们这样做3D.en.md) |
+| 2026-12-15 | 换个角度看座舱：评价体系带来的思考 | [Looking at the Cockpit from Another Angle: Thoughts on the Evaluation System](articles/misc/换个角度看座舱：评价体系带来的思考/换个角度看座舱：评价体系带来的思考.en.md) |
+| 2026-12-22 | AI游戏开发论坛的见闻与思考：得知道想要什么 | [Notes from the AI Game Development Forum: You Have to Know What You Want](articles/misc/AI游戏开发论坛的见闻与思考：得知道想要什么/AI游戏开发论坛的见闻与思考：得知道想要什么.en.md) |
+| 2026-12-28 | AI游戏开发Workshop：一次现场体验与技术观察 | [AI Game Development Workshop: A Hands-On Experience and Technical Observations](articles/misc/AI游戏开发Workshop：一次现场体验与技术观察/AI游戏开发Workshop：一次现场体验与技术观察.en.md) |
 
 ## 数据层
 
