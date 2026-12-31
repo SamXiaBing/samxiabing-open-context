@@ -14,7 +14,7 @@
 
 ## 系列索引
 
-共 104 篇已发表文章，其中 104 篇提供英文版（*.en.md，与原文同目录）。英文主版索引见 [README.md](README.md)。
+共 115 篇已发表文章，其中 115 篇提供英文版（*.en.md，与原文同目录）。英文主版索引见 [README.md](README.md)。
 
 ### 车漆材质系列（Car Paint Materials）（7 篇）
 
@@ -28,7 +28,7 @@
 | 2026-08-26 | 座舱3D HMI材质：车漆（六）天气特效层 | [Cockpit 3D HMI Materials: Car Paint (Part 6) — The Weather Effects Layer](articles/carpaint/座舱3D HMI材质：车漆（六）天气特效层/座舱3D HMI材质：车漆（六）天气特效层.en.md) |
 | 2026-09-28 | 座舱3D HMI材质：SR 感知车辆车漆材质 | [Cockpit 3D HMI Materials: Paint Material for SR-Perceived Vehicles](articles/carpaint/座舱3D HMI材质：SR 感知车辆车漆材质/座舱3D HMI材质：SR 感知车辆车漆材质.en.md) |
 
-### 场景材质系列（Scene Materials & Effects）（18 篇）
+### 场景材质系列（Scene Materials & Effects）（21 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -50,6 +50,9 @@
 | 2026-09-21 | 座舱3D HMI场景：车模桌面场景光源的四个层面 | [Cockpit 3D HMI Scenes: The Four Layers of Lighting in a Desktop Car Scene](articles/rendering/座舱3D HMI场景：车模桌面场景光源的四个层面/座舱3D HMI场景：车模桌面场景光源的四个层面.en.md) |
 | 2026-10-10 | 座舱3D HMI材质：座椅调节的材质状态 | [Cockpit 3D HMI Materials: Material States for Seat Adjustment](articles/rendering/座舱3D HMI材质：座椅调节的材质状态/座舱3D HMI材质：座椅调节的材质状态.en.md) |
 | 2026-10-21 | 座舱3D HMI材质：座椅舒适功能特效 | [Cabin 3D HMI Materials: Seat Comfort Feature Effects](articles/rendering/座舱3D HMI材质：座椅舒适功能特效/座舱3D HMI材质：座椅舒适功能特效.en.md) |
+| 2026-10-28 | 座舱3D HMI场景：空调出风效果 | [Cockpit 3D HMI Scenes: The Air Vent Airflow Effect](articles/rendering/座舱3D HMI场景：空调出风效果/座舱3D HMI场景：空调出风效果.en.md) |
+| 2026-11-04 | 座舱3D HMI场景：声场可视化 | [Cockpit 3D HMI Scenes: Visualizing the Sound Field](articles/rendering/座舱3D HMI场景：声场可视化/座舱3D HMI场景：声场可视化.en.md) |
+| 2026-11-11 | 座舱3D HMI特效：运动模式流光特效 | [Cockpit 3D HMI Effects: The Flowing Light Effect for Sport Mode](articles/rendering/座舱3D HMI特效：运动模式流光特效/座舱3D HMI特效：运动模式流光特效.en.md) |
 
 ### 性能优化系列（Performance）（10 篇）
 
@@ -66,7 +69,7 @@
 | 2026-10-19 | 座舱3D HMI性能：从后台内存泄漏到通信机制改造 | [Cabin 3D HMI Performance: From a Background Memory Leak to a Communication Refactor](articles/perf/座舱3D HMI性能：从后台内存泄漏到通信机制改造/座舱3D HMI性能：从后台内存泄漏到通信机制改造.en.md) |
 | 2026-10-26 | 座舱3D HMI性能：应用冷启超标的耗时点 | [Cockpit 3D HMI Performance: Where App Cold Start Overruns Its Budget](articles/perf/座舱3D HMI性能：应用冷启超标的耗时点/座舱3D HMI性能：应用冷启超标的耗时点.en.md) |
 
-### 稳定性系列（Stability）（4 篇）
+### 稳定性系列（Stability）（6 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -74,8 +77,10 @@
 | 2026-07-06 | 座舱3D HMI稳定性：ANR 主动检测方案（二） | [Cockpit 3D HMI Stability: A Proactive ANR Detection Scheme (Part 2)](articles/stability/座舱3D HMI稳定性：ANR 主动检测方案（二）/座舱3D HMI稳定性：ANR 主动检测方案（二）.en.md) |
 | 2026-08-24 | 座舱3D HMI稳定性：黑屏 · binder清理与锁竞争 | [Cockpit 3D HMI Stability: Black Screens · Binder Cleanup and Lock Contention](articles/stability/座舱3D HMI稳定性：黑屏 · binder清理与锁竞争/座舱3D HMI稳定性：黑屏 · binder清理与锁竞争.en.md) |
 | 2026-08-31 | 座舱3D HMI稳定性：黑屏 · STR引发的误杀 | [Cockpit 3D HMI Stability: Black Screen · False Kills Triggered by STR](articles/stability/座舱3D HMI稳定性：黑屏 · STR引发的误杀/座舱3D HMI稳定性：黑屏 · STR引发的误杀.en.md) |
+| 2026-11-02 | 座舱3D HMI稳定性：假死检测与进程恢复 | [Cockpit 3D HMI Stability: Freeze Detection and Process Recovery](articles/stability/座舱3D HMI稳定性：假死检测与进程恢复/座舱3D HMI稳定性：假死检测与进程恢复.en.md) |
+| 2026-11-09 | 座舱3D HMI稳定性：本地化时序竞争导致的开机 ANR | [Cockpit 3D HMI Stability: A Boot ANR Caused by a Localization Timing Race](articles/stability/座舱3D HMI稳定性：本地化时序竞争导致的开机 ANR/座舱3D HMI稳定性：本地化时序竞争导致的开机 ANR.en.md) |
 
-### 开发框架系列（Dev Framework）（15 篇）
+### 开发框架系列（Dev Framework）（17 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -94,6 +99,8 @@
 | 2026-10-16 | 座舱3D HMI 框架：资源管理模块的入口 | [Cockpit 3D HMI Framework: The Entry Point of the Resource Management Module](articles/framework/座舱3D HMI 框架：资源管理模块的入口/座舱3D HMI 框架：资源管理模块的入口.en.md) |
 | 2026-10-23 | 座舱3D HMI 框架：AssetLoaderBase 加载器 | [Cockpit 3D HMI Framework: The AssetLoaderBase Loader](articles/framework/座舱3D HMI 框架：AssetLoaderBase 加载器/座舱3D HMI 框架：AssetLoaderBase 加载器.en.md) |
 | 2026-10-27 | 座舱3D HMI 框架：AssetLoaderPool 的缓存与释放 | [Cockpit 3D HMI Framework: Caching and Release in AssetLoaderPool](articles/framework/座舱3D HMI 框架：AssetLoaderPool 的缓存与释放/座舱3D HMI 框架：AssetLoaderPool 的缓存与释放.en.md) |
+| 2026-11-06 | 座舱3D HMI 框架：加载器子类与加载实现 | [Cockpit 3D HMI Framework: Loader Subclasses and Load Implementations](articles/framework/座舱3D HMI 框架：加载器子类与加载实现/座舱3D HMI 框架：加载器子类与加载实现.en.md) |
+| 2026-11-13 | 座舱3D HMI 框架：资源模块的接入层 | [Cockpit 3D HMI Framework: The Integration Layer of the Resource Module](articles/framework/座舱3D HMI 框架：资源模块的接入层/座舱3D HMI 框架：资源模块的接入层.en.md) |
 
 ### 本地化系列（Localization）（5 篇）
 
@@ -114,7 +121,7 @@
 | 2026-07-10 | 座舱3D HMI工具链：资产导入规则模块 | [Cockpit 3D HMI Toolchain: The Asset Import Rules Module](articles/tools/座舱3D HMI工具链：资产导入规则模块/座舱3D HMI工具链：资产导入规则模块.en.md) |
 | 2026-07-17 | 座舱3D HMI工具链：依据配置文件生成的调试面板 | [Cockpit 3D HMI Toolchain: A Debug Panel Generated from Configuration Files](articles/tools/座舱3D HMI工具链：依据配置文件生成的调试面板/座舱3D HMI工具链：依据配置文件生成的调试面板.en.md) |
 
-### 智驾 SR 系列（SR · Surround Rendering）（27 篇）
+### 智驾 SR 系列（SR · Surround Rendering）（29 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -145,8 +152,10 @@
 | 2026-09-29 | 智驾 SR 开发：SR 地面的动态下沉方案 | [ADAS SR Development: Dynamic Ground Sinking for SR Terrain](articles/sr/智驾 SR 开发：SR 地面的动态下沉方案/智驾 SR 开发：SR 地面的动态下沉方案.en.md) |
 | 2026-10-12 | 智驾 SR 开发：不用补间库的车身部件动画 | [Smart Driving SR Development: Body Part Animation Without a Tween Library](articles/sr/智驾 SR 开发：不用补间库的车身部件动画/智驾 SR 开发：不用补间库的车身部件动画.en.md) |
 | 2026-10-22 | 智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪 | [ADAS SR Development: Detecting and Trimming Loop-Back Segments on the Trajectory Line](articles/sr/智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪/智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪.en.md) |
+| 2026-10-29 | 智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡 | [ADAS SR Development: Height-Based Trimming of the Cruise Trajectory to Avoid Multi-Floor Overlap](articles/sr/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡/智驾 SR 开发：按高度截取巡航轨迹，避开多层遮挡.en.md) |
+| 2026-11-05 | 智驾 SR 开发：演算出的天空 | [ADAS SR Development: The Computed Sky](articles/sr/智驾 SR 开发：演算出的天空/智驾 SR 开发：演算出的天空.en.md) |
 
-### 工程实践拾遗（Engineering Notes）（14 篇）
+### 工程实践拾遗（Engineering Notes）（16 篇）
 
 | 日期 | 标题 | English |
 |---|---|---|
@@ -164,6 +173,8 @@
 | 2026-06-19 | 车机端 3D HMI 日志打印：性能影响与控制策略 | [3D HMI Logging on In-Vehicle Units: Performance Costs and Control Strategies](articles/misc/车机端 3D HMI 日志打印：性能影响与控制策略/车机端 3D HMI 日志打印：性能影响与控制策略.en.md) |
 | 2026-06-24 | 3D 视图挖个洞，把视频画面填进去 | [Punch a Hole in the 3D View and Fill It with Video](articles/misc/3D 视图挖个洞，把视频画面填进去/3D 视图挖个洞，把视频画面填进去.en.md) |
 | 2026-09-05 | 车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案 | [Generative UI on the Vehicle Head Unit: A Native Unity UI Toolkit Renderer for the A2UI Protocol](articles/misc/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案/车机端生成式 UI 实践：A2UI 协议的 Unity UI Toolkit 原生渲染方案.en.md) |
+| 2026-11-25 | 从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考 | [From Feature Entries to Capability Orchestration: Thoughts on the Evolution of Cockpit Software in the AIOS Era](articles/misc/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考/从功能入口到能力编排：关于 AIOS 时代座舱软件演进的思考.en.md) |
+| 2026-12-08 | 当AI不再需要我们这样做3D | [When AI No Longer Needs Us to Do 3D This Way](articles/misc/当AI不再需要我们这样做3D/当AI不再需要我们这样做3D.en.md) |
 
 ## 数据层
 
