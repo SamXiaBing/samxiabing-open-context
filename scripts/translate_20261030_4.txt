@@ -1,3 +1,0 @@
-D:\AIWorkSpace\articles-corpus\articles\perf\座舱3D HMI性能：从后台内存泄漏到通信机制改造\座舱3D HMI性能：从后台内存泄漏到通信机制改造.md
-D:\AIWorkSpace\articles-corpus\articles\rendering\座舱3D HMI材质：座椅舒适功能特效\座舱3D HMI材质：座椅舒适功能特效.md
-D:\AIWorkSpace\articles-corpus\articles\sr\智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪\智驾 SR 开发：绕圈路段在轨迹线上的识别与裁剪.md

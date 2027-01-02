@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
 """比对微信已发表清单与语料库，定位 media/final 中的新文章文件夹。"""
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
-ROOT = Path(r"D:\AIWorkSpace\articles-corpus")
-SRC = Path(r"D:\AIWorkSpace\media\final")
+ROOT = Path(__file__).resolve().parent.parent
+SRC = Path(os.environ.get("MEDIA_FINAL", str(ROOT.parent / "media" / "final")))
 
 WECHAT = [
     ("座舱3D HMI 开发框架：Command 机制的设计与用途", "2026-09-18"),

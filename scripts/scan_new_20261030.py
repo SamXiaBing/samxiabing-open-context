@@ -1,13 +1,14 @@
 # -*- coding: utf-8 -*-
 """扫描 media/final 中未入库的文章文件夹，标注 mtime、系列分类、疑似冗余。"""
 import json
+import os
 import re
 import sys
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r"D:\AIWorkSpace\articles-corpus")
-SRC = Path(r"D:\AIWorkSpace\media\final")
+ROOT = Path(__file__).resolve().parent.parent
+SRC = Path(os.environ.get("MEDIA_FINAL", str(ROOT.parent / "media" / "final")))
 
 
 def norm(s: str) -> str:

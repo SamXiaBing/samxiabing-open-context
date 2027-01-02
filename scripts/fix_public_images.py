@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
 """一次性修复公开层文章的破损 OSS 图片链接：按出现顺序映射到本地图。"""
+import os
 import re
 import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path(r"D:\AIWorkSpace\media\final")
+SRC = Path(os.environ.get("MEDIA_FINAL", str(ROOT.parent / "media" / "final")))
 
 # 文章文件夹名 -> 按出现顺序映射的本地图片名
 FIXES = {

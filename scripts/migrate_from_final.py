@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""从 D:\\AIWorkSpace\\media\\final 迁移文章到语料库（只复制不移动）。
+"""从 media/final（默认 ../media/final，可用环境变量 MEDIA_FINAL 覆盖）迁移文章到语料库（只复制不移动）。
 
 - 每篇文章: <系列>/<原标题>/ 目录，含同名 md（注入 frontmatter）+ 图片
 - OSS 签名/公众号图片链接优先匹配本地同名图改写为相对路径，失败则尝试下载，再失败标记 broken
@@ -7,14 +7,15 @@
 - 产出 MIGRATION-REPORT.md
 """
 import datetime
+import os
 import re
 import shutil
 import sys
 import urllib.request
 from pathlib import Path
 
-SRC = Path(r"D:\AIWorkSpace\media\final")
 ROOT = Path(__file__).resolve().parent.parent
+SRC = Path(os.environ.get("MEDIA_FINAL", str(ROOT.parent / "media" / "final")))
 IMG_EXT = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 SKIP_DIRS = {".codely", ".codely-cli", ".cursor-history", "demo_headlights", "diagrams",
              "getnote_import", "render_cover_scripts", "video_production", "浮生散记"}

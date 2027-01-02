@@ -1,3 +1,0 @@
-D:\AIWorkSpace\articles-corpus\articles\framework\座舱3D HMI 框架：AssetLoaderBase 加载器\座舱3D HMI 框架：AssetLoaderBase 加载器.md
-D:\AIWorkSpace\articles-corpus\articles\perf\座舱3D HMI性能：应用冷启超标的耗时点\座舱3D HMI性能：应用冷启超标的耗时点.md
-D:\AIWorkSpace\articles-corpus\articles\framework\座舱3D HMI 框架：AssetLoaderPool 的缓存与释放\座舱3D HMI 框架：AssetLoaderPool 的缓存与释放.md

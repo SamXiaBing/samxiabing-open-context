@@ -5,3 +5,4 @@ MIGRATION-REPORT.md
 __pycache__/
 *.pyc
 Thumbs.db
+.codely-cli/
